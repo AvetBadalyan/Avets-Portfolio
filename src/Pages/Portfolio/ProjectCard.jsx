@@ -106,7 +106,7 @@ const ProjectCard = ({ project, onSelect }) => {
       {/* Caption — always visible on all screen sizes */}
       <div className="project-card__info">
         <div className="project-card__info-head">
-          <h3 className="project-card__title-static">{project.siteName}</h3>
+          <h4 className="project-card__title-static">{project.siteName}</h4>
           <span className="project-card__category-static">
             {project.category}
           </span>

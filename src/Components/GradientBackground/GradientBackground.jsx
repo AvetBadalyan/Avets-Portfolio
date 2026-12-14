@@ -37,7 +37,7 @@ const GradientBackground = ({ className = "" }) => {
   );
 
   return (
-    <div className={`gradient-bg ${className}`}>
+    <div className={`gradient-bg ${className}`} aria-hidden="true">
       {/* Primary animated gradient orbs - CSS animations */}
       <div className="gradient-bg__orb gradient-bg__orb--1" />
       <div className="gradient-bg__orb gradient-bg__orb--2" />

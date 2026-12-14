@@ -176,7 +176,7 @@ const Experience = () => {
                     {job.portfolioLink && (
                       <a href="#portfolio" className="experience__compact-link">
                         See projects
-                        <FaArrowDown />
+                        <FaArrowDown aria-hidden="true" />
                       </a>
                     )}
                   </div>
