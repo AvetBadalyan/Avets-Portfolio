@@ -20,7 +20,7 @@
   }
 
   &__card {
-    max-width: 700px;
+    max-width: 70rem;
     margin: 0 auto;
     padding: var(--space-3xl);
     background: var(--glass-bg-solid);
@@ -51,8 +51,8 @@
   }
 
   &__status-dot {
-    width: 10px;
-    height: 10px;
+    width: 1rem;
+    height: 1rem;
     background: var(--status-green);
     border-radius: 50%;
     animation: pulse-green 2s ease-in-out infinite;
@@ -115,8 +115,8 @@
   }
 
   &__item-icon {
-    width: 54px;
-    height: 54px;
+    width: 5.4rem;
+    height: 5.4rem;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -128,8 +128,8 @@
     transition: transform var(--duration-base) var(--easing-default);
 
     @media (max-width: 600px) {
-      width: 48px;
-      height: 48px;
+      width: 4.8rem;
+      height: 4.8rem;
       font-size: var(--icon-size-md);
     }
   }

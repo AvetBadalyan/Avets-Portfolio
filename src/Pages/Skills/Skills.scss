@@ -42,13 +42,13 @@
 
   &__grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
     gap: var(--space-lg);
-    max-width: 900px;
+    max-width: 90rem;
     margin: 0 auto;
 
     @media (max-width: 768px) {
-      grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
       gap: var(--space-md);
     }
 
@@ -99,8 +99,8 @@
   }
 
   &__icon {
-    width: 50px;
-    height: 50px;
+    width: 5rem;
+    height: 5rem;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -113,13 +113,13 @@
     }
 
     @media (max-width: 768px) {
-      width: 40px;
-      height: 40px;
+      width: 4rem;
+      height: 4rem;
     }
 
     @media (max-width: 480px) {
-      width: 35px;
-      height: 35px;
+      width: 3.5rem;
+      height: 3.5rem;
     }
   }
 
@@ -142,7 +142,7 @@
 
   &__level {
     width: 100%;
-    height: 6px;
+    height: 0.6rem;
     background: hsla(var(--primary-hue), 20%, 50%, 0.15);
     border-radius: var(--border-radius-pill);
     overflow: hidden;

@@ -289,14 +289,14 @@
     pointer-events: none;
 
     &--outer {
-      inset: -30px;
+      inset: -3rem;
       border: 2px dashed var(--color-accent);
       opacity: 0.3;
       animation: ringPulse 3s ease-in-out infinite;
     }
 
     &--inner {
-      inset: -15px;
+      inset: -1.5rem;
       border: 1px solid var(--color-accent);
       opacity: 0.2;
       animation: ringPulse 3s ease-in-out infinite 0.5s;

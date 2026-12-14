@@ -48,39 +48,39 @@
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-xl);
-    max-width: 800px;
+    max-width: 80rem;
     margin: 0 auto;
 
     @media (max-width: 768px) {
       grid-template-columns: 1fr;
-      max-width: 400px;
+      max-width: 40rem;
     }
   }
 
   /* Academic section gets 3 columns (3 universities = 1 row) */
   &__section:last-child &__grid {
     grid-template-columns: repeat(3, 1fr);
-    max-width: 1050px;
+    max-width: 105rem;
 
     @media (max-width: 900px) {
       grid-template-columns: repeat(2, 1fr);
-      max-width: 700px;
+      max-width: 70rem;
     }
 
     @media (max-width: 600px) {
       grid-template-columns: 1fr;
-      max-width: 400px;
+      max-width: 40rem;
     }
   }
 
   /* Smaller logos in academic section for 3-column layout */
   &__section:last-child &__card-logo {
-    width: 110px;
-    height: 110px;
+    width: 11rem;
+    height: 11rem;
 
     @media (max-width: 900px) {
-      width: 130px;
-      height: 130px;
+      width: 13rem;
+      height: 13rem;
     }
   }
 
@@ -130,8 +130,8 @@
   }
 
   &__card-logo {
-    width: 140px;
-    height: 140px;
+    width: 14rem;
+    height: 14rem;
     border-radius: var(--border-radius-2);
     overflow: hidden;
     background: var(--color-on-primary);
@@ -147,8 +147,8 @@
     }
 
     @media (max-width: 600px) {
-      width: 120px;
-      height: 120px;
+      width: 12rem;
+      height: 12rem;
     }
 
     .education__card:hover & {
@@ -177,7 +177,7 @@
   &__card-field {
     font-size: var(--font-size-sm);
     color: var(--color-dark);
-    line-height: 1.5;
+    line-height: var(--line-height-tight);
 
     strong {
       color: var(--color-black);

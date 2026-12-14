@@ -4,7 +4,7 @@
 
 .project-modal {
   position: relative;
-  max-width: 720px;
+  max-width: 72rem;
   width: 100%;
   max-height: 90vh;
   overflow-y: auto;
@@ -13,7 +13,7 @@
   box-shadow: var(--shadow-xl);
 
   &::-webkit-scrollbar {
-    width: 6px;
+    width: 0.6rem;
   }
 
   &::-webkit-scrollbar-track {
@@ -127,7 +127,7 @@
     font-size: var(--font-size-2xl);
     font-weight: var(--fw-bold);
     color: var(--color-black);
-    line-height: 1.2;
+    line-height: var(--line-height-heading);
 
     @media (max-width: 600px) {
       font-size: var(--font-size-xl);

@@ -245,7 +245,7 @@
     position: fixed;
     top: 0;
     right: 0;
-    width: min(85vw, 400px);
+    width: min(85vw, 40rem);
     /* 100dvh (dynamic viewport) so the panel matches the visible area with the
        mobile browser bars shown/hidden — 100vh overshoots and pushed the bottom
        button under the chrome. Fallback to 100vh for older browsers. */

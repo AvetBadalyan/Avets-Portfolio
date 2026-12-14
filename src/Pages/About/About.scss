@@ -19,7 +19,7 @@
     grid-template-columns: 1fr 1.3fr;
     gap: var(--space-4xl);
     align-items: start;
-    max-width: 1100px;
+    max-width: 110rem;
     margin: 0 auto;
 
     @media (max-width: 900px) {
@@ -38,7 +38,7 @@
 
     @media (max-width: 900px) {
       position: static;
-      max-width: 500px;
+      max-width: 50rem;
       width: 100%;
       margin: 0 auto;
     }
@@ -88,7 +88,7 @@
   }
 
   &__language-bar {
-    height: 8px;
+    height: 0.8rem;
     background: hsla(var(--primary-hue), 20%, 50%, 0.15);
     border-radius: var(--border-radius-pill);
     overflow: hidden;

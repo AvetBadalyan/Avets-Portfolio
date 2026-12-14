@@ -42,7 +42,6 @@
   --space-3xl: 4rem;
   --space-4xl: 4.8rem;
   --space-5xl: 6.4rem;
-  --space-6xl: 8rem;
 
   /* FONT FAMILIES */
   --font-family-body: "Roboto", sans-serif;
@@ -63,15 +62,14 @@
        - h6 (14px)                        → --font-size-sm
        - h3-mobile (20px)                 → --font-size-lg
        - h3 (24px)                        → --font-size-xl
-     Two responsive-only sizes stay named for their role (used only in @media
-     overrides): --font-size-h2-mobile and --font-size-h1-responsive. */
+     One responsive-only size stays named for its role (used only in @media
+     overrides): --font-size-h1-responsive. h2 on phones reuses --font-size-xl. */
   --font-size-xs: 1.2rem; /* 12px - uppercase pills/badges & micro-labels only (short, glanced) */
   --font-size-sm: 1.4rem; /* 14px - readability floor for any text that is actually read */
   --font-size-base: 1.6rem; /* 16px - body text, nav links */
   --font-size-md: 1.8rem; /* 18px - subtitles, card titles, small headings (h4) */
   --font-size-lg: 2rem; /* 20px */
   --font-size-xl: 2.4rem; /* 24px - h3 */
-  --font-size-h2-mobile: 2.6rem; /* 26px - h2 on phones */
   --font-size-2xl: 3rem; /* 30px - h2 */
   --font-size-h1-responsive: 3.4rem; /* 34px - h1 on tablet/phone */
   --font-size-3xl: 4rem; /* 40px - h1 */
@@ -569,7 +567,7 @@ img {
   font-family: var(--font-family-body);
   font-size: var(--font-size-base);
   font-weight: var(--fw-semibold);
-  line-height: 1.1;
+  line-height: var(--line-height-heading);
   text-decoration: none;
   white-space: nowrap;
   border: 2px solid transparent;
@@ -667,7 +665,7 @@ img {
   }
 
   h2 {
-    font-size: var(--font-size-h2-mobile);
+    font-size: var(--font-size-xl);
   }
 
   h3 {
@@ -718,7 +716,7 @@ button {
    ============================================ */
 
 ::-webkit-scrollbar {
-  width: 10px;
+  width: 1rem;
 }
 
 ::-webkit-scrollbar-track {
