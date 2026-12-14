@@ -11,7 +11,7 @@
     ],
     "headers": [
       {
-        "source": "**/ai-catalog.json",
+        "source": "**/.well-known/*.json",
         "headers": [
           {
             "key": "Content-Type",

@@ -1,0 +1,26 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:avets-portfolio.web.app:docs:llms-txt",
+      "displayName": "Avet Badalyan Portfolio (llms.txt)",
+      "type": "text/markdown",
+      "url": "https://avets-portfolio.web.app/llms.txt",
+      "description": "Markdown summary of Avet Badalyan, a frontend engineer, with links to his portfolio, GitHub and LinkedIn.",
+      "representativeQueries": [
+        "who is Avet Badalyan",
+        "find a frontend engineer with React and Shopify experience"
+      ]
+    },
+    {
+      "identifier": "urn:air:avets-portfolio.web.app:site:portfolio",
+      "displayName": "Avet Badalyan Portfolio Website",
+      "type": "text/html",
+      "url": "https://avets-portfolio.web.app/",
+      "description": "Portfolio with experience, skills, education and 20 projects including MERN apps and Shopify themes.",
+      "representativeQueries": [
+        "view Avet Badalyan's portfolio projects",
+        "React and Node.js developer portfolio with Shopify themes"
+      ]
+    }
+  ]
+}
